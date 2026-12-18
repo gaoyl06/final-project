@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Hobby - Table Tennis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+    <div class="header">
+        <h1>My Hobby: Table Tennis</h1>
+        <a href="index.html">Professional Website</a> |
+        <a href="app.html">Play My Game</a> |
+        <a href="#video">Watch a Video</a>
+    </div>
+
+    <div class="content">
+        <h2>Why I Enjoy Table Tennis</h2>
+        <p>Table tennis is one of my favorite sports. I enjoy the speed of the game and the challenge of improving my skills.</p>
+
+        <img src="images/table-tennis.jpg" alt="Table tennis paddles and ball">
+
+        <p>Image source: <a href="https://www.frontgate.com/set-of-two-outdoor-ping-pong-paddles/796347">Frontgate</a></p>
+
+        <h2>How to Improve</h2>
+        <ol>
+            <li>Learn the basic techniques
+                <ul>
+                    <li>Forehand drive</li>
+                    <li>Backhand drive</li>
+                    <li>Serving</li>
+                </ul>
+            </li>
+            <li>Practice footwork</li>
+            <li>Play matches with friends</li>
+        </ol>
+    </div>
+
+    <div class="content" id="video">
+        <h2>Table Tennis Tutorial</h2>
+        <iframe width="560" height="315"
+            src="https://www.youtube.com/embed/Abe_FicwtAE"
+            title="Table Tennis Tutorial"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <div class="content">
+        <h2>Explore Olympic Sports Data</h2>
+
+        <script type="module"
+            src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js">
+        </script>
+
+        <tableau-viz
+            src="https://public.tableau.com/views/HowGlobalistheOlympicGames/MedalMap"
+            width="100%" height="650" toolbar="bottom">
+        </tableau-viz>
+
+        <p>Visualization by Neil Richards.</p>
+    </div>
+
+    <div class="footer">
+        <a href="#top">Back to Top</a>
+    </div>
+
+</body>
+</html>
